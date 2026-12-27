@@ -1,409 +1,409 @@
 {
-  "checked_at": "2026-12-26T23:44:40.420248Z",
+  "checked_at": "2026-12-27T02:52:49.731284Z",
   "host": "ykr.moe",
   "range": "11000-11130",
-  "online_count": 9,
+  "online_count": 15,
   "ports": [
     {
       "port": 11000,
       "online": false,
-      "ms": 522,
+      "ms": 461,
       "error": "OSError"
     },
     {
       "port": 11001,
       "online": true,
-      "ms": 514,
+      "ms": 459,
       "error": ""
     },
     {
       "port": 11002,
       "online": true,
-      "ms": 509,
+      "ms": 459,
       "error": ""
     },
     {
       "port": 11003,
       "online": true,
-      "ms": 510,
+      "ms": 460,
       "error": ""
     },
     {
       "port": 11004,
       "online": true,
-      "ms": 510,
+      "ms": 459,
       "error": ""
     },
     {
       "port": 11005,
       "online": false,
-      "ms": 509,
+      "ms": 461,
       "error": "OSError"
     },
     {
       "port": 11006,
       "online": false,
-      "ms": 508,
+      "ms": 458,
       "error": "OSError"
     },
     {
       "port": 11007,
       "online": false,
-      "ms": 521,
+      "ms": 459,
       "error": "OSError"
     },
     {
       "port": 11008,
       "online": false,
-      "ms": 509,
+      "ms": 459,
       "error": "OSError"
     },
     {
       "port": 11009,
       "online": false,
-      "ms": 508,
+      "ms": 459,
       "error": "OSError"
     },
     {
       "port": 11010,
       "online": false,
-      "ms": 3913,
+      "ms": 3827,
       "error": "OSError"
     },
     {
       "port": 11011,
       "online": false,
-      "ms": 3913,
+      "ms": 3827,
       "error": "OSError"
     },
     {
       "port": 11012,
       "online": false,
-      "ms": 506,
+      "ms": 457,
       "error": "OSError"
     },
     {
       "port": 11013,
       "online": false,
-      "ms": 507,
+      "ms": 455,
       "error": "OSError"
     },
     {
       "port": 11014,
       "online": false,
-      "ms": 507,
+      "ms": 457,
       "error": "OSError"
     },
     {
       "port": 11015,
       "online": false,
-      "ms": 505,
+      "ms": 455,
       "error": "OSError"
     },
     {
       "port": 11016,
       "online": false,
-      "ms": 505,
+      "ms": 454,
       "error": "OSError"
     },
     {
       "port": 11017,
       "online": false,
-      "ms": 505,
+      "ms": 458,
       "error": "OSError"
     },
     {
       "port": 11018,
       "online": false,
-      "ms": 517,
+      "ms": 452,
       "error": "OSError"
     },
     {
       "port": 11019,
       "online": false,
-      "ms": 509,
+      "ms": 453,
       "error": "OSError"
     },
     {
       "port": 11020,
       "online": false,
-      "ms": 503,
+      "ms": 455,
       "error": "OSError"
     },
     {
       "port": 11021,
       "online": false,
-      "ms": 3909,
+      "ms": 3822,
       "error": "OSError"
     },
     {
       "port": 11022,
       "online": false,
-      "ms": 504,
+      "ms": 454,
       "error": "OSError"
     },
     {
       "port": 11023,
       "online": false,
-      "ms": 504,
+      "ms": 452,
       "error": "OSError"
     },
     {
       "port": 11024,
       "online": false,
-      "ms": 503,
+      "ms": 451,
       "error": "OSError"
     },
     {
       "port": 11025,
       "online": false,
-      "ms": 515,
+      "ms": 453,
       "error": "OSError"
     },
     {
       "port": 11026,
       "online": false,
-      "ms": 503,
+      "ms": 451,
       "error": "OSError"
     },
     {
       "port": 11027,
       "online": false,
-      "ms": 502,
+      "ms": 452,
       "error": "OSError"
     },
     {
       "port": 11028,
       "online": false,
-      "ms": 3906,
+      "ms": 3820,
       "error": "OSError"
     },
     {
       "port": 11029,
       "online": false,
-      "ms": 507,
+      "ms": 452,
       "error": "OSError"
     },
     {
       "port": 11030,
       "online": false,
-      "ms": 501,
+      "ms": 451,
       "error": "OSError"
     },
     {
       "port": 11031,
       "online": false,
-      "ms": 506,
+      "ms": 450,
       "error": "OSError"
     },
     {
       "port": 11032,
       "online": false,
-      "ms": 99,
+      "ms": 137,
       "error": "OSError"
     },
     {
       "port": 11033,
       "online": false,
-      "ms": 98,
+      "ms": 137,
       "error": "OSError"
     },
     {
       "port": 11034,
       "online": false,
-      "ms": 100,
+      "ms": 138,
       "error": "OSError"
     },
     {
       "port": 11035,
       "online": false,
-      "ms": 99,
+      "ms": 137,
       "error": "OSError"
     },
     {
       "port": 11036,
       "online": false,
-      "ms": 100,
+      "ms": 138,
       "error": "OSError"
     },
     {
       "port": 11037,
       "online": false,
-      "ms": 110,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11038,
       "online": false,
-      "ms": 99,
+      "ms": 136,
       "error": "OSError"
     },
     {
       "port": 11039,
       "online": false,
-      "ms": 110,
+      "ms": 138,
       "error": "OSError"
     },
     {
       "port": 11040,
       "online": false,
-      "ms": 110,
+      "ms": 136,
       "error": "OSError"
     },
     {
       "port": 11041,
       "online": false,
-      "ms": 3505,
+      "ms": 3508,
       "error": "OSError"
     },
     {
       "port": 11042,
       "online": false,
-      "ms": 100,
+      "ms": 138,
       "error": "OSError"
     },
     {
       "port": 11043,
       "online": false,
-      "ms": 3505,
+      "ms": 3508,
       "error": "OSError"
     },
     {
       "port": 11044,
       "online": false,
-      "ms": 99,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11045,
       "online": false,
-      "ms": 3505,
+      "ms": 3507,
       "error": "OSError"
     },
     {
       "port": 11046,
       "online": false,
-      "ms": 109,
+      "ms": 136,
       "error": "OSError"
     },
     {
       "port": 11047,
       "online": false,
-      "ms": 3505,
+      "ms": 3507,
       "error": "OSError"
     },
     {
       "port": 11048,
       "online": false,
-      "ms": 3505,
+      "ms": 3507,
       "error": "OSError"
     },
     {
       "port": 11049,
       "online": false,
-      "ms": 100,
+      "ms": 137,
       "error": "OSError"
     },
     {
       "port": 11050,
       "online": false,
-      "ms": 100,
+      "ms": 137,
       "error": "OSError"
     },
     {
       "port": 11051,
       "online": false,
-      "ms": 100,
+      "ms": 137,
       "error": "OSError"
     },
     {
       "port": 11052,
       "online": false,
-      "ms": 98,
+      "ms": 136,
       "error": "OSError"
     },
     {
       "port": 11053,
       "online": false,
-      "ms": 98,
+      "ms": 137,
       "error": "OSError"
     },
     {
       "port": 11054,
       "online": false,
-      "ms": 99,
+      "ms": 137,
       "error": "OSError"
     },
     {
       "port": 11055,
       "online": false,
-      "ms": 105,
+      "ms": 136,
       "error": "OSError"
     },
     {
       "port": 11056,
       "online": false,
-      "ms": 98,
+      "ms": 137,
       "error": "OSError"
     },
     {
       "port": 11057,
       "online": false,
-      "ms": 98,
+      "ms": 137,
       "error": "OSError"
     },
     {
       "port": 11058,
       "online": false,
-      "ms": 3503,
+      "ms": 3505,
       "error": "OSError"
     },
     {
       "port": 11059,
-      "online": false,
-      "ms": 3504,
-      "error": "OSError"
+      "online": true,
+      "ms": 160,
+      "error": ""
     },
     {
       "port": 11060,
       "online": false,
-      "ms": 99,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11061,
       "online": false,
-      "ms": 98,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11062,
       "online": false,
-      "ms": 98,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11063,
       "online": false,
-      "ms": 3504,
+      "ms": 3502,
       "error": "OSError"
     },
     {
       "port": 11064,
       "online": false,
-      "ms": 3504,
+      "ms": 3502,
       "error": "OSError"
     },
     {
       "port": 11065,
       "online": false,
-      "ms": 99,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11066,
       "online": true,
-      "ms": 98,
+      "ms": 134,
       "error": ""
     },
     {
@@ -415,55 +415,55 @@
     {
       "port": 11068,
       "online": false,
-      "ms": 3503,
+      "ms": 3505,
       "error": "OSError"
     },
     {
       "port": 11069,
       "online": false,
-      "ms": 3503,
+      "ms": 3505,
       "error": "OSError"
     },
     {
       "port": 11070,
       "online": false,
-      "ms": 98,
+      "ms": 134,
       "error": "OSError"
     },
     {
       "port": 11071,
       "online": false,
-      "ms": 3503,
+      "ms": 3505,
       "error": "OSError"
     },
     {
       "port": 11072,
       "online": false,
-      "ms": 98,
+      "ms": 136,
       "error": "OSError"
     },
     {
       "port": 11073,
       "online": false,
-      "ms": 98,
+      "ms": 136,
       "error": "OSError"
     },
     {
       "port": 11074,
       "online": false,
-      "ms": 98,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11075,
       "online": false,
-      "ms": 99,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11076,
       "online": false,
-      "ms": 98,
+      "ms": 135,
       "error": "OSError"
     },
     {
@@ -486,26 +486,26 @@
     },
     {
       "port": 11080,
-      "online": false,
-      "ms": 98,
-      "error": "OSError"
+      "online": true,
+      "ms": 135,
+      "error": ""
     },
     {
       "port": 11081,
-      "online": false,
-      "ms": 99,
-      "error": "OSError"
+      "online": true,
+      "ms": 135,
+      "error": ""
     },
     {
       "port": 11082,
-      "online": false,
-      "ms": 99,
-      "error": "OSError"
+      "online": true,
+      "ms": 135,
+      "error": ""
     },
     {
       "port": 11083,
       "online": false,
-      "ms": 98,
+      "ms": 135,
       "error": "OSError"
     },
     {
@@ -517,55 +517,55 @@
     {
       "port": 11085,
       "online": false,
-      "ms": 99,
+      "ms": 136,
       "error": "OSError"
     },
     {
       "port": 11086,
       "online": false,
-      "ms": 99,
+      "ms": 134,
       "error": "OSError"
     },
     {
       "port": 11087,
       "online": false,
-      "ms": 98,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11088,
       "online": true,
-      "ms": 98,
+      "ms": 134,
       "error": ""
     },
     {
       "port": 11089,
       "online": false,
-      "ms": 3504,
+      "ms": 3505,
       "error": "OSError"
     },
     {
       "port": 11090,
       "online": false,
-      "ms": 98,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11091,
       "online": false,
-      "ms": 3503,
+      "ms": 3501,
       "error": "OSError"
     },
     {
       "port": 11092,
       "online": false,
-      "ms": 98,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11093,
       "online": false,
-      "ms": 99,
+      "ms": 134,
       "error": "OSError"
     },
     {
@@ -577,91 +577,91 @@
     {
       "port": 11095,
       "online": false,
-      "ms": 99,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11096,
       "online": false,
-      "ms": 98,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11097,
       "online": false,
-      "ms": 98,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11098,
       "online": false,
-      "ms": 3504,
+      "ms": 3505,
       "error": "OSError"
     },
     {
       "port": 11099,
       "online": true,
-      "ms": 98,
+      "ms": 135,
       "error": ""
     },
     {
       "port": 11100,
       "online": false,
-      "ms": 98,
+      "ms": 134,
       "error": "OSError"
     },
     {
       "port": 11101,
       "online": false,
-      "ms": 98,
+      "ms": 134,
       "error": "OSError"
     },
     {
       "port": 11102,
       "online": false,
-      "ms": 99,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11103,
-      "online": false,
-      "ms": 3504,
-      "error": "OSError"
+      "online": true,
+      "ms": 172,
+      "error": ""
     },
     {
       "port": 11104,
       "online": false,
-      "ms": 98,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11105,
       "online": false,
-      "ms": 99,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11106,
       "online": false,
-      "ms": 107,
+      "ms": 168,
       "error": "OSError"
     },
     {
       "port": 11107,
-      "online": false,
-      "ms": 3504,
-      "error": "OSError"
+      "online": true,
+      "ms": 314,
+      "error": ""
     },
     {
       "port": 11108,
       "online": false,
-      "ms": 98,
+      "ms": 134,
       "error": "OSError"
     },
     {
       "port": 11109,
       "online": false,
-      "ms": 100,
+      "ms": 134,
       "error": "OSError"
     },
     {
@@ -679,19 +679,19 @@
     {
       "port": 11112,
       "online": true,
-      "ms": 98,
+      "ms": 135,
       "error": ""
     },
     {
       "port": 11113,
       "online": false,
-      "ms": 3504,
+      "ms": 3505,
       "error": "OSError"
     },
     {
       "port": 11114,
       "online": false,
-      "ms": 99,
+      "ms": 134,
       "error": "OSError"
     },
     {
@@ -703,37 +703,37 @@
     {
       "port": 11116,
       "online": false,
-      "ms": 99,
+      "ms": 134,
       "error": "OSError"
     },
     {
       "port": 11117,
       "online": false,
-      "ms": 3504,
+      "ms": 3505,
       "error": "OSError"
     },
     {
       "port": 11118,
       "online": true,
-      "ms": 99,
+      "ms": 135,
       "error": ""
     },
     {
       "port": 11119,
       "online": false,
-      "ms": 98,
+      "ms": 134,
       "error": "OSError"
     },
     {
       "port": 11120,
       "online": false,
-      "ms": 98,
+      "ms": 134,
       "error": "OSError"
     },
     {
       "port": 11121,
       "online": false,
-      "ms": 99,
+      "ms": 135,
       "error": "OSError"
     },
     {
@@ -745,49 +745,49 @@
     {
       "port": 11123,
       "online": false,
-      "ms": 99,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11124,
       "online": false,
-      "ms": 99,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11125,
       "online": false,
-      "ms": 105,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11126,
       "online": false,
-      "ms": 98,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11127,
       "online": false,
-      "ms": 98,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11128,
       "online": false,
-      "ms": 98,
+      "ms": 135,
       "error": "OSError"
     },
     {
       "port": 11129,
       "online": false,
-      "ms": 98,
+      "ms": 134,
       "error": "OSError"
     },
     {
       "port": 11130,
       "online": false,
-      "ms": 99,
+      "ms": 135,
       "error": "OSError"
     }
   ]
